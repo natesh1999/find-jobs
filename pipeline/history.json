@@ -1,5 +1,31 @@
 [
  {
+  "checked": "2026-12-10T09:57:41.013913+05:30",
+  "findings": [
+   {
+    "company": "Amazon",
+    "url": "https://www.amazon.jobs/content/en/locations/india/bangalore?keyword%5B%5D=data+engineer",
+    "first": false,
+    "emails": [],
+    "items": [
+     {
+      "title": "Data Engineer I, Data Engineer I",
+      "loc": "",
+      "ok": "unknown",
+      "link": "https://www.amazon.jobs/en-us/jobs/job/10625261"
+     },
+     {
+      "title": "Software Dev Engineer I, Amazon University Talent Acquisition",
+      "loc": "",
+      "ok": "unknown",
+      "link": "https://www.amazon.jobs/en-us/jobs/job/10623018"
+     }
+    ]
+   }
+  ],
+  "errors": []
+ },
+ {
   "checked": "2026-12-09T05:45:51.329710+05:30",
   "findings": [
    {
