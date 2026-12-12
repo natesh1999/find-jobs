@@ -1,5 +1,77 @@
 [
  {
+  "checked": "2026-12-12T12:12:21.367950+05:30",
+  "findings": [
+   {
+    "company": "Amazon",
+    "url": "https://www.amazon.jobs/content/en/locations/india/bangalore?keyword%5B%5D=data+engineer",
+    "first": false,
+    "emails": [],
+    "items": [
+     {
+      "title": "10+ years of non-internship professional software development experience",
+      "loc": "",
+      "ok": "unknown",
+      "link": ""
+     },
+     {
+      "title": "5+ years of non-internship professional software development experience",
+      "loc": "",
+      "ok": "unknown",
+      "link": ""
+     },
+     {
+      "title": "Senior SDE- Kernel Engineer, SSG",
+      "loc": "",
+      "ok": "unknown",
+      "link": "https://www.amazon.jobs/en-us/jobs/job/10627158"
+     },
+     {
+      "title": "Senior Software Development Engineer, Alexa Shopping",
+      "loc": "",
+      "ok": "unknown",
+      "link": "https://www.amazon.jobs/en-us/jobs/job/10626978"
+     },
+     {
+      "title": "Software Dev Engineer I, Amazon University Talent Acquisition",
+      "loc": "",
+      "ok": "unknown",
+      "link": "https://www.amazon.jobs/en-us/jobs/job/10623018"
+     }
+    ]
+   },
+   {
+    "company": "Google",
+    "url": "https://www.google.com/about/careers/applications/jobs/results?q=%22Data%20Engineer%22",
+    "first": false,
+    "emails": [],
+    "items": [
+     {
+      "title": "Senior Data Engineer, Tech and Data Enablement (English)",
+      "loc": "",
+      "ok": "unknown",
+      "link": ""
+     }
+    ]
+   },
+   {
+    "company": "JPMorganChase",
+    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs?keyword=Data+Engineer&location=Bengaluru%2C+Karnataka%2C+India&locationId=300000081145775&locationLevel=city&mode=location&radius=25&radiusUnit=MI",
+    "first": false,
+    "emails": [],
+    "items": [
+     {
+      "title": "Software Engineering ( 31 )",
+      "loc": "",
+      "ok": "unknown",
+      "link": ""
+     }
+    ]
+   }
+  ],
+  "errors": []
+ },
+ {
   "checked": "2026-12-11T12:16:08.652026+05:30",
   "findings": [
    {
