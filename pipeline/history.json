@@ -1,5 +1,51 @@
 [
  {
+  "checked": "2026-12-14T10:02:14.270741+05:30",
+  "findings": [
+   {
+    "company": "Amazon",
+    "url": "https://www.amazon.jobs/content/en/locations/india/bangalore?keyword%5B%5D=data+engineer",
+    "first": false,
+    "emails": [],
+    "items": [
+     {
+      "title": "8+ years of non-internship professional software development experience",
+      "loc": "",
+      "ok": "unknown",
+      "link": ""
+     },
+     {
+      "title": "ICQA Research Analyst, ICQA",
+      "loc": "",
+      "ok": "unknown",
+      "link": "https://www.amazon.jobs/en-us/jobs/job/10627519"
+     },
+     {
+      "title": "Sr Software Engineer, Amazon Now",
+      "loc": "",
+      "ok": "unknown",
+      "link": "https://www.amazon.jobs/en-us/jobs/job/10627524"
+     }
+    ]
+   },
+   {
+    "company": "JPMorganChase",
+    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs?keyword=Data+Engineer&location=Bengaluru%2C+Karnataka%2C+India&locationId=300000081145775&locationLevel=city&mode=location&radius=25&radiusUnit=MI",
+    "first": false,
+    "emails": [],
+    "items": [
+     {
+      "title": "Software Engineering ( 30 )",
+      "loc": "",
+      "ok": "unknown",
+      "link": ""
+     }
+    ]
+   }
+  ],
+  "errors": []
+ },
+ {
   "checked": "2026-12-12T12:12:21.367950+05:30",
   "findings": [
    {
