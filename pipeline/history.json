@@ -1,5 +1,37 @@
 [
  {
+  "checked": "2026-12-17T03:23:45.271657+05:30",
+  "findings": [
+   {
+    "company": "Amazon",
+    "url": "https://www.amazon.jobs/content/en/locations/india/bangalore?keyword%5B%5D=data+engineer",
+    "first": false,
+    "emails": [],
+    "items": [
+     {
+      "title": "Applied Scientist I, International Seller Services",
+      "loc": "",
+      "ok": "unknown",
+      "link": "https://www.amazon.jobs/en-us/jobs/job/10595857"
+     },
+     {
+      "title": "Applied Scientist II, Cross Border Science and Analytics",
+      "loc": "",
+      "ok": "unknown",
+      "link": "https://www.amazon.jobs/en-us/jobs/job/10558453"
+     },
+     {
+      "title": "Senior Applied Scientist, Amazon Core Search",
+      "loc": "",
+      "ok": "unknown",
+      "link": "https://www.amazon.jobs/en-us/jobs/job/10478047"
+     }
+    ]
+   }
+  ],
+  "errors": []
+ },
+ {
   "checked": "2026-12-16T12:15:00.475555+05:30",
   "findings": [
    {
