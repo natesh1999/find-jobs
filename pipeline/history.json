@@ -1,5 +1,45 @@
 [
  {
+  "checked": "2026-12-18T00:05:49.954385+05:30",
+  "findings": [
+   {
+    "company": "GE Vernova",
+    "url": "https://careers.gevernova.com/jobs?keyword=Lead%20Data%20Engineer%20%E2%80%93%20Engineering%20Systems&filter%5Bstate%5D%5B0%5D=Karn%C4%81taka&filter%5Bcity%5D%5B0%5D=Bengaluru",
+    "first": false,
+    "emails": [],
+    "items": [
+     {
+      "title": "Lead Engineer System Engineering",
+      "loc": "",
+      "ok": "match",
+      "link": "https://careers.gevernova.com/lead-engineer-system-engineering/job/R5058978"
+     }
+    ]
+   },
+   {
+    "company": "Amazon",
+    "url": "https://www.amazon.jobs/content/en/locations/india/bangalore?keyword%5B%5D=data+engineer",
+    "first": false,
+    "emails": [],
+    "items": [
+     {
+      "title": "Support Engineer IV, Amazon Pharmacy Operations",
+      "loc": "",
+      "ok": "unknown",
+      "link": "https://www.amazon.jobs/en-us/jobs/job/10632097"
+     },
+     {
+      "title": "Support Engineer, Amazon Pharmacy Operations",
+      "loc": "",
+      "ok": "unknown",
+      "link": "https://www.amazon.jobs/en-us/jobs/job/10632100"
+     }
+    ]
+   }
+  ],
+  "errors": []
+ },
+ {
   "checked": "2026-12-17T03:23:45.271657+05:30",
   "findings": [
    {
