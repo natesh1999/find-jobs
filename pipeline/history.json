@@ -1,5 +1,135 @@
 [
  {
+  "checked": "2026-12-19T23:18:21.024924+05:30",
+  "findings": [
+   {
+    "company": "Amazon",
+    "url": "https://www.amazon.jobs/content/en/locations/india/bangalore?keyword%5B%5D=data+engineer",
+    "first": false,
+    "emails": [],
+    "items": [
+     {
+      "title": "Machine Learning Engineer II, Enki",
+      "loc": "",
+      "ok": "unknown",
+      "link": "https://www.amazon.jobs/en-us/jobs/job/10630587"
+     },
+     {
+      "title": "Software Development Manager",
+      "loc": "",
+      "ok": "unknown",
+      "link": "https://www.amazon.jobs/en-us/jobs/job/10630585"
+     }
+    ]
+   },
+   {
+    "company": "JPMorganChase",
+    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs?keyword=Data+Engineer&location=Bengaluru%2C+Karnataka%2C+India&locationId=300000081145775&locationLevel=city&mode=location&radius=25&radiusUnit=MI",
+    "first": false,
+    "emails": [],
+    "items": [
+     {
+      "title": "Data Scientist Associate",
+      "loc": "Bengaluru, Karnataka, India",
+      "ok": "match",
+      "link": ""
+     },
+     {
+      "title": "Director/Principal Engineer \u2014 AI & Data Engineering",
+      "loc": "Bengaluru, Karnataka, India",
+      "ok": "match",
+      "link": ""
+     },
+     {
+      "title": "Infrastructure Engineer III- Storage & Automation",
+      "loc": "Bengaluru, Karnataka, India",
+      "ok": "match",
+      "link": ""
+     },
+     {
+      "title": "Infrastructure Engineer III-Storage & Automation",
+      "loc": "Bengaluru, Karnataka, India",
+      "ok": "match",
+      "link": ""
+     },
+     {
+      "title": "Lead Data Engineer-Python/ PySpark",
+      "loc": "Hyderabad, Telangana, India",
+      "ok": "match",
+      "link": ""
+     },
+     {
+      "title": "Lead Infrastructure Engineer- VMware VCF SDN (NSX)",
+      "loc": "Hyderabad, Telangana, India",
+      "ok": "match",
+      "link": ""
+     },
+     {
+      "title": "Software Engineer II - C#, .NET Core",
+      "loc": "Bengaluru, Karnataka, India",
+      "ok": "match",
+      "link": ""
+     },
+     {
+      "title": "Software Engineer II - Java Automation Engineer (AI/ML)",
+      "loc": "Bengaluru, Karnataka, India",
+      "ok": "match",
+      "link": ""
+     },
+     {
+      "title": "Software Engineer III - Java Full Stack",
+      "loc": "Bengaluru, Karnataka, India",
+      "ok": "match",
+      "link": ""
+     },
+     {
+      "title": "Software Engineer III -Technofunctional Quality Engineer",
+      "loc": "Bengaluru, Karnataka, India",
+      "ok": "match",
+      "link": ""
+     },
+     {
+      "title": "Software Engineer III Java Springboot AWS",
+      "loc": "Bengaluru, Karnataka, India",
+      "ok": "match",
+      "link": ""
+     },
+     {
+      "title": "Software Engineer III- SAP ABAP, Fiori, RAP",
+      "loc": "Mumbai, Maharashtra, India",
+      "ok": "match",
+      "link": ""
+     },
+     {
+      "title": "Software Engineer III-Data Engineer",
+      "loc": "Bengaluru, Karnataka, India",
+      "ok": "match",
+      "link": ""
+     },
+     {
+      "title": "Software Engineering",
+      "loc": "Bengaluru, Karnataka, India",
+      "ok": "match",
+      "link": ""
+     },
+     {
+      "title": "Software Engineering ( 27 )",
+      "loc": "",
+      "ok": "unknown",
+      "link": ""
+     },
+     {
+      "title": "Sr. Principal Software Engineer",
+      "loc": "Bengaluru, Karnataka, India",
+      "ok": "match",
+      "link": ""
+     }
+    ]
+   }
+  ],
+  "errors": []
+ },
+ {
   "checked": "2026-12-18T23:47:53.393623+05:30",
   "findings": [
    {
