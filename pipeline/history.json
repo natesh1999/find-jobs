@@ -1,5 +1,63 @@
 [
  {
+  "checked": "2026-12-20T23:24:23.815447+05:30",
+  "findings": [
+   {
+    "company": "Amazon",
+    "url": "https://www.amazon.jobs/content/en/locations/india/bangalore?keyword%5B%5D=data+engineer",
+    "first": false,
+    "emails": [],
+    "items": [
+     {
+      "title": "2+ years of front-end web development experience",
+      "loc": "",
+      "ok": "unknown",
+      "link": ""
+     },
+     {
+      "title": "Programmer Analyst II, Relay Product Excellence Agentic Solutions",
+      "loc": "",
+      "ok": "unknown",
+      "link": "https://www.amazon.jobs/en-us/jobs/job/10579584"
+     }
+    ]
+   },
+   {
+    "company": "JPMorganChase",
+    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs?keyword=Data+Engineer&location=Bengaluru%2C+Karnataka%2C+India&locationId=300000081145775&locationLevel=city&mode=location&radius=25&radiusUnit=MI",
+    "first": false,
+    "emails": [],
+    "items": [
+     {
+      "title": "Lead Software Engineer - Python, Flask, PostgreSQL",
+      "loc": "Bengaluru, Karnataka, India",
+      "ok": "match",
+      "link": ""
+     },
+     {
+      "title": "Lead Software Engineer- Java",
+      "loc": "Bengaluru, Karnataka, India",
+      "ok": "match",
+      "link": ""
+     },
+     {
+      "title": "Quant Analytics Analyst - Card Marketing",
+      "loc": "Bengaluru, Karnataka, India",
+      "ok": "match",
+      "link": ""
+     },
+     {
+      "title": "Software Engineering ( 25 )",
+      "loc": "",
+      "ok": "unknown",
+      "link": ""
+     }
+    ]
+   }
+  ],
+  "errors": []
+ },
+ {
   "checked": "2026-12-19T23:18:21.024924+05:30",
   "findings": [
    {
