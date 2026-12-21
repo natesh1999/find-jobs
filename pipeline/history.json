@@ -1,5 +1,113 @@
 [
  {
+  "checked": "2026-12-22T03:17:58.044504+05:30",
+  "findings": [
+   {
+    "company": "Amazon",
+    "url": "https://www.amazon.jobs/content/en/locations/india/bangalore?keyword%5B%5D=data+engineer",
+    "first": false,
+    "emails": [],
+    "items": [
+     {
+      "title": "3+ years of non-internship professional software development experience",
+      "loc": "",
+      "ok": "unknown",
+      "link": ""
+     },
+     {
+      "title": "Software Development Engineer",
+      "loc": "",
+      "ok": "unknown",
+      "link": "https://www.amazon.jobs/en-us/jobs/job/10571791"
+     }
+    ]
+   },
+   {
+    "company": "Google",
+    "url": "https://www.google.com/about/careers/applications/jobs/results?q=%22Data%20Engineer%22",
+    "first": false,
+    "emails": [],
+    "items": [
+     {
+      "title": "AI Data Engineer, Professional Services, Google Cloud",
+      "loc": "",
+      "ok": "unknown",
+      "link": ""
+     }
+    ]
+   },
+   {
+    "company": "JPMorganChase",
+    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs?keyword=Data+Engineer&location=Bengaluru%2C+Karnataka%2C+India&locationId=300000081145775&locationLevel=city&mode=location&radius=25&radiusUnit=MI",
+    "first": false,
+    "emails": [],
+    "items": [
+     {
+      "title": "Data Scientist Lead - Agentic Solutions",
+      "loc": "Bengaluru, Karnataka, India",
+      "ok": "match",
+      "link": ""
+     },
+     {
+      "title": "Infrastructure Engineer III- Storage & Automation",
+      "loc": "Bengaluru, Karnataka, India",
+      "ok": "match",
+      "link": ""
+     },
+     {
+      "title": "Lead Data Engineer-Python/ PySpark",
+      "loc": "Hyderabad, Telangana, India",
+      "ok": "match",
+      "link": ""
+     },
+     {
+      "title": "Lead Software Engineer",
+      "loc": "Bengaluru, Karnataka, India",
+      "ok": "match",
+      "link": ""
+     },
+     {
+      "title": "Lead Software Engineer - Java",
+      "loc": "Bengaluru, Karnataka, India",
+      "ok": "match",
+      "link": ""
+     },
+     {
+      "title": "Lead Software Engineer - Java Full Stack, React",
+      "loc": "Bengaluru, Karnataka, India",
+      "ok": "match",
+      "link": ""
+     },
+     {
+      "title": "Lead Software Engineer - Java, Python, Databases, AI",
+      "loc": "Bengaluru, Karnataka, India",
+      "ok": "match",
+      "link": ""
+     },
+     {
+      "title": "Lead Software Engineer-Java Spring boot",
+      "loc": "Bengaluru, Karnataka, India",
+      "ok": "match",
+      "link": ""
+     },
+     {
+      "title": "Software Engineer III - Fullstack",
+      "loc": "Bengaluru, Karnataka, India",
+      "ok": "match",
+      "link": ""
+     },
+     {
+      "title": "Software Engineering ( 31 )",
+      "loc": "",
+      "ok": "unknown",
+      "link": ""
+     }
+    ]
+   }
+  ],
+  "errors": []
+ },
+ {
   "checked": "2026-12-20T23:24:23.815447+05:30",
   "findings": [
    {
