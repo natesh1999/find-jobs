@@ -1,5 +1,37 @@
 [
  {
+  "checked": "2026-12-25T01:08:06.085959+05:30",
+  "findings": [
+   {
+    "company": "Amazon",
+    "url": "https://www.amazon.jobs/content/en/locations/india/bangalore?keyword%5B%5D=data+engineer",
+    "first": false,
+    "emails": [],
+    "items": [
+     {
+      "title": "3+ years of non-internship professional software development experience",
+      "loc": "",
+      "ok": "unknown",
+      "link": ""
+     },
+     {
+      "title": "Software Engineer II, Selection Monitoring, Selection Monitoring",
+      "loc": "",
+      "ok": "unknown",
+      "link": "https://www.amazon.jobs/en-us/jobs/job/10603048"
+     },
+     {
+      "title": "Sr. Application Architect",
+      "loc": "",
+      "ok": "unknown",
+      "link": "https://www.amazon.jobs/en-us/jobs/job/10570012"
+     }
+    ]
+   }
+  ],
+  "errors": []
+ },
+ {
   "checked": "2026-12-24T01:10:44.518553+05:30",
   "findings": [
    {
