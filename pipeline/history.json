@@ -1,5 +1,25 @@
 [
  {
+  "checked": "2026-12-28T00:03:22.866409+05:30",
+  "findings": [
+   {
+    "company": "Amazon",
+    "url": "https://www.amazon.jobs/content/en/locations/india/bangalore?keyword%5B%5D=data+engineer",
+    "first": false,
+    "emails": [],
+    "items": [
+     {
+      "title": "Business Intelligence Engineer, Risk and Compliance Solutions (RCS)",
+      "loc": "",
+      "ok": "unknown",
+      "link": "https://www.amazon.jobs/en-us/jobs/job/10636034"
+     }
+    ]
+   }
+  ],
+  "errors": []
+ },
+ {
   "checked": "2026-12-25T01:08:06.085959+05:30",
   "findings": [
    {
