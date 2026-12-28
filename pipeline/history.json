@@ -1,5 +1,165 @@
 [
  {
+  "checked": "2026-12-29T04:59:16.407846+05:30",
+  "findings": [
+   {
+    "company": "Amazon",
+    "url": "https://www.amazon.jobs/content/en/locations/india/bangalore?keyword%5B%5D=data+engineer",
+    "first": false,
+    "emails": [],
+    "items": [
+     {
+      "title": "3+ years of non-internship professional software development experience",
+      "loc": "",
+      "ok": "unknown",
+      "link": ""
+     },
+     {
+      "title": "Network Dev Engineer II, Corporate Network Core Engineering",
+      "loc": "",
+      "ok": "unknown",
+      "link": "https://www.amazon.jobs/en-us/jobs/job/10593706"
+     },
+     {
+      "title": "SDE II - Platform BSP Engineer, SSG",
+      "loc": "",
+      "ok": "unknown",
+      "link": "https://www.amazon.jobs/en-us/jobs/job/10638230"
+     }
+    ]
+   },
+   {
+    "company": "JPMorganChase",
+    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs?keyword=Data+Engineer&location=Bengaluru%2C+Karnataka%2C+India&locationId=300000081145775&locationLevel=city&mode=location&radius=25&radiusUnit=MI",
+    "first": false,
+    "emails": [],
+    "items": [
+     {
+      "title": "Data Scientist Lead - Agentic Solutions",
+      "loc": "Bengaluru, Karnataka, India",
+      "ok": "match",
+      "link": ""
+     },
+     {
+      "title": "Director/Principal Engineer \u2014 AI & Data Engineering",
+      "loc": "Bengaluru, Karnataka, India",
+      "ok": "match",
+      "link": ""
+     },
+     {
+      "title": "Lead Data Engineer - Tooling Center of Excellence",
+      "loc": "Bengaluru, Karnataka, India",
+      "ok": "match",
+      "link": ""
+     },
+     {
+      "title": "Lead Data Engineer-Python/ PySpark",
+      "loc": "Hyderabad, Telangana, India",
+      "ok": "match",
+      "link": ""
+     },
+     {
+      "title": "Lead Software Engineer",
+      "loc": "Bengaluru, Karnataka, India",
+      "ok": "match",
+      "link": ""
+     },
+     {
+      "title": "Lead Software Engineer - AI Solutioning",
+      "loc": "Bengaluru, Karnataka, India",
+      "ok": "match",
+      "link": ""
+     },
+     {
+      "title": "Lead Software Engineer - Full Stack/AI Engineer",
+      "loc": "Bengaluru, Karnataka, India",
+      "ok": "match",
+      "link": ""
+     },
+     {
+      "title": "Lead Software Engineer - Fullstack",
+      "loc": "Hyderabad, Telangana, India",
+      "ok": "match",
+      "link": ""
+     },
+     {
+      "title": "Lead Software Engineer - Java, AWS",
+      "loc": "Hyderabad, Telangana, India",
+      "ok": "match",
+      "link": ""
+     },
+     {
+      "title": "Lead Software Engineer - Java, Python, Databases, AI",
+      "loc": "Bengaluru, Karnataka, India",
+      "ok": "match",
+      "link": ""
+     },
+     {
+      "title": "Lead Software Engineer - Java/Python, AI/ML",
+      "loc": "Bengaluru, Karnataka, India",
+      "ok": "match",
+      "link": ""
+     },
+     {
+      "title": "Lead Software Engineer - Platform Engineer",
+      "loc": "Bengaluru, Karnataka, India",
+      "ok": "match",
+      "link": ""
+     },
+     {
+      "title": "Lead Software Engineer-Java Spring boot",
+      "loc": "Bengaluru, Karnataka, India",
+      "ok": "match",
+      "link": ""
+     },
+     {
+      "title": "Software Engineer III",
+      "loc": "Bengaluru, Karnataka, India",
+      "ok": "match",
+      "link": ""
+     },
+     {
+      "title": "Software Engineer III - Fullstack",
+      "loc": "Bengaluru, Karnataka, India",
+      "ok": "match",
+      "link": ""
+     },
+     {
+      "title": "Software Engineer III - Java, AWS",
+      "loc": "Hyderabad, Telangana, India",
+      "ok": "match",
+      "link": ""
+     },
+     {
+      "title": "Software Engineer III-Data Engineer",
+      "loc": "Bengaluru, Karnataka, India",
+      "ok": "match",
+      "link": ""
+     },
+     {
+      "title": "Software Engineering",
+      "loc": "Bengaluru, Karnataka, India",
+      "ok": "match",
+      "link": ""
+     },
+     {
+      "title": "Software Engineering ( 27 )",
+      "loc": "",
+      "ok": "unknown",
+      "link": ""
+     },
+     {
+      "title": "Sr. Principal Software Engineer",
+      "loc": "Bengaluru, Karnataka, India",
+      "ok": "match",
+      "link": ""
+     }
+    ]
+   }
+  ],
+  "errors": []
+ },
+ {
   "checked": "2026-12-28T00:03:22.866409+05:30",
   "findings": [
    {
