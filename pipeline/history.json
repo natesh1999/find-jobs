@@ -1,5 +1,45 @@
 [
  {
+  "checked": "2026-12-31T05:04:15.861755+05:30",
+  "findings": [
+   {
+    "company": "Amazon",
+    "url": "https://www.amazon.jobs/content/en/locations/india/bangalore?keyword%5B%5D=data+engineer",
+    "first": false,
+    "emails": [],
+    "items": [
+     {
+      "title": "Network Development Engineer, Corporate Network Engineering - Core",
+      "loc": "",
+      "ok": "unknown",
+      "link": "https://www.amazon.jobs/en-us/jobs/job/10535923"
+     }
+    ]
+   },
+   {
+    "company": "JPMorganChase",
+    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs?keyword=Data+Engineer&location=Bengaluru%2C+Karnataka%2C+India&locationId=300000081145775&locationLevel=city&mode=location&radius=25&radiusUnit=MI",
+    "first": false,
+    "emails": [],
+    "items": [
+     {
+      "title": "Data Scientist Lead - Agentic Solutions",
+      "loc": "Bengaluru, Karnataka, India",
+      "ok": "match",
+      "link": ""
+     },
+     {
+      "title": "Lead Software Engineer - Java, Springboot, AWS",
+      "loc": "Bengaluru, Karnataka, India",
+      "ok": "match",
+      "link": ""
+     }
+    ]
+   }
+  ],
+  "errors": []
+ },
+ {
   "checked": "2026-12-30T02:25:35.969564+05:30",
   "findings": [
    {
